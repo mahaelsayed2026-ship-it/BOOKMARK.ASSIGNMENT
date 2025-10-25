@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookmark</title>  
+  
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/all.min.css"/>
+  <link rel="stylesheet" href="./css/bootstrap.min.css"/> 
+  <link rel="stylesheet" href="./css/style.css"/>
+</head> 
+<body>
+
+<main> 
+ <section>
+  <div class="container" > 
+    <h1 class="text-center my-4 py-2 position-relative title-bookmarker">Bookmarker</h1>
+
+     <p class="text-center my-4">Bookmark your favorite sites</p>
+  <form id="bookmarkForm" class="p-3 border rounded bg-white shadow-sm">
+          <div class="mb-3">
+            <label for="sitename" class="form-label fw-bold">
+              <i class="bi bi-bookmark-fill"></i> Site Name
+            </label>
+            <input type="text" id="sitename" class="form-control" placeholder="Bookmark Name" />
+            <p class="error name-error invisible">Site name must contain at least 3 characters</p>
+          </div>
+
+          <div class="mb-3">
+            <label for="siteurl" class="form-label fw-bold">
+              <i class="bi bi-link-45deg"></i> Site URL
+            </label>
+            <input type="text" id="siteurl" class="form-control" placeholder="Website URL" />
+            <p class="error url-error invisible">Site URL must be a valid one</p>
+          </div>
+
+          <div class="text-center my-4">
+            <button type="submit" class="btn btn-danger w-25">Submit</button>
+          </div>
+        </form>
+
+        <table class="table table-striped mt-4 text-center align-middle">
+          <thead class="table-danger">
+            <tr>
+              <th>Index</th>
+              <th>Website Name</th>
+              <th>Visit</th>
+              <th>Delete</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+
+  
+</div>
+
+ </section>
+</main> 
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<!-- Scripts -->
+<script src="./js/bootstrap.bundle.min.js"></script>
+<script src="./js/index.js"></script>
+
+</body> 
+</html>
